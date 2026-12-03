@@ -1,0 +1,11 @@
+erDiagram
+ USERS ||--o| PROFILES : has
+ CATEGORIES ||--o{ PRODUCTS : contains
+ CATEGORIES o|--o{ CATEGORIES : parent
+ PRODUCTS ||--o{ PRODUCT_SUPPLIER : links
+ SUPPLIERS ||--o{ PRODUCT_SUPPLIER : links
+ PRODUCTS ||--o{ STOCKS : has
+ WAREHOUSES ||--o{ STOCKS : has
+ PRODUCTS ||--o{ STOCK_MOVEMENTS : has
+ WAREHOUSES ||--o{ STOCK_MOVEMENTS : has
+

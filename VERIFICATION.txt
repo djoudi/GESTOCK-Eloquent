@@ -1,0 +1,1 @@
+PHP lint: 16/16 (inclut Blade: syntaxe PHP seulement). Bash syntax: True. Composer, PostgreSQL, Laravel runtime, PowerShell, Docker: non exécutés. GitHub: non publié.
